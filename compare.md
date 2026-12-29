@@ -1,0 +1,3 @@
+Run	Model	Gaussian	CLAHE	Training data	Epochs requested	Batch size	Learning rate	Data split path	Samples	Accuracy	Precision	Recall	F1	Model path
+20261229_141532_evaluate_d3c42cad	resnet50	TRUE	TRUE	/mnt/d/lung_cancer_classification/lung_cancer_classification/data/demo/train	1	1	0.001	/mnt/d/lung_cancer_classification/lung_cancer_classification/data/demo/val	9	0.555555556	0.644444444	0.555555556	0.527777778	/mnt/d/lung_cancer_classification/lung_cancer_classification/runs/20261229_140604_train_fe349a7f/models/best_resnet50_model.h5
+<img width="2593" height="59" alt="image" src="https://github.com/user-attachments/assets/ef96a674-0940-4cb0-9faa-5fbf366cba85" />
